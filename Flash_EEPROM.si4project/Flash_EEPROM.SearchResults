@@ -1,0 +1,3 @@
+---- buffsize Matches (3 in 2 files) ----
+FlashPROM.h (Flash) line 45 : #define buffsize sizeof(tpSettings)
+main in main.c (Core\Src) : //		printf("buffsize %d\r\n",buffsize);

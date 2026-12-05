@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"flash_eeprom\startup_stm32f103xe.o"
+"flash_eeprom\main.o"
+"flash_eeprom\stm32f1xx_it.o"
+"flash_eeprom\stm32f1xx_hal_msp.o"
+"flash_eeprom\stm32f1xx_hal_gpio_ex.o"
+"flash_eeprom\stm32f1xx_hal_crc.o"
+"flash_eeprom\stm32f1xx_hal.o"
+"flash_eeprom\stm32f1xx_hal_rcc.o"
+"flash_eeprom\stm32f1xx_hal_rcc_ex.o"
+"flash_eeprom\stm32f1xx_hal_gpio.o"
+"flash_eeprom\stm32f1xx_hal_dma.o"
+"flash_eeprom\stm32f1xx_hal_cortex.o"
+"flash_eeprom\stm32f1xx_hal_pwr.o"
+"flash_eeprom\stm32f1xx_hal_flash.o"
+"flash_eeprom\stm32f1xx_hal_flash_ex.o"
+"flash_eeprom\stm32f1xx_hal_exti.o"
+"flash_eeprom\stm32f1xx_hal_uart.o"
+"flash_eeprom\system_stm32f1xx.o"
+"flash_eeprom\flashprom.o"
+--library_type=microlib --strict --scatter "Flash_EEPROM\Flash_EEPROM.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Flash_EEPROM.map" -o Flash_EEPROM\Flash_EEPROM.axf
